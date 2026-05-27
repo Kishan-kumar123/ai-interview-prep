@@ -3,7 +3,7 @@ import InterviewQuestions from "./InterviewQuestions";
 import CodingQuestions from "./CodingQuestions";
 import AptitudeQuestions from "./AptitudeQuestions";
 
-export const OPENROUTER_API_KEY = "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";
+
 export const MODEL = "deepseek/deepseek-v4-flash:free";
 
 const TABS = [
