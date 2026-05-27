@@ -3,8 +3,6 @@ Overview
 
 AI Interview Preparation Platform is a smart web application designed to help students, freshers, and job seekers prepare for technical and HR interviews using Artificial Intelligence. The platform generates interview questions dynamically based on the selected category or technology stack. It provides users with an easy and interactive way to practice interview questions and improve their confidence before real interviews.
 
-
-
 This project was developed using the MERN stack concepts with React for the frontend and Node.js with Express for the backend. The application also integrates OpenRouter API to generate AI-powered interview questions using modern language models.
 
 The main objective of this project is to simplify interview preparation and provide personalized practice questions for users in different domains such as Java, Python, Web Development, Data Structures, DBMS, Operating Systems, HR Interviews, and more.
